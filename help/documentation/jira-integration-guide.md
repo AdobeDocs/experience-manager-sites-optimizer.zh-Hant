@@ -250,7 +250,7 @@ Sites Optimizer會建立票證並顯示「已建立Jira票證」。 票證的Jir
    ![已選取一個影像，且可使用「建立票證」動作時，遺失替代文字機會](./assets/jira-integration/alt-text-select-issue.png){align="center"}
 
 1. Select **建立票證**。
-1. 在&#x200B;**建立Jira票證**&#x200B;對話方塊中，保留預先填入的&#x200B;**票證名稱** （例如`[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html`），或加以編輯。
+1. 在&#x200B;**建立Jira票證**&#x200B;對話方塊中，保留預先填入的&#x200B;**票證名稱** （例如`[ASO] Missing alt text – found on https://www.adobe.com/tw/products/photoshop/generative-fill.html`），或加以編輯。
 1. 檢閱&#x200B;**問題名稱**&#x200B;和&#x200B;**問題說明**。 說明列出&#x200B;**頁面URL**、**影像URL**&#x200B;和&#x200B;**建議的替代文字**。
 
    ![建立Jira票證對話方塊，用於缺少顯示票證名稱、專案、問題型別和一個問題區塊的替代文字](./assets/jira-integration/alt-text-dialog.png){align="center"}
@@ -261,15 +261,15 @@ Jira票證會列出受影響的頁面，然後是問題：
 
 ```markdown
 **Affected pages:**
-- https://www.adobe.com/products/photoshop/generative-fill.html
+- https://www.adobe.com/tw/products/photoshop/generative-fill.html
 
 ---
 
-**[ASO] Missing alt text – found on https://www.adobe.com/products/photoshop/generative-fill.html**
+**[ASO] Missing alt text – found on https://www.adobe.com/tw/products/photoshop/generative-fill.html**
 
-**Page URL:** https://www.adobe.com/products/photoshop/generative-fill.html
+**Page URL:** https://www.adobe.com/tw/products/photoshop/generative-fill.html
 
-**Image URL:** https://www.adobe.com/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
+**Image URL:** https://www.adobe.com/tw/cc-shared/fragments/products/photoshop/generative-fill/personalization/media_1986ceaab1420f3df0c4ff92b962e01bd402c0d53.jpg?width=750&format=jpg&optimize=medium
 
 **Suggested alt text:** Photoshop Generate Similar displays three variations of a red-and-green tomato on a plate.
 ```
@@ -303,7 +303,7 @@ Sites Optimizer會建立一個票證。 其中會列出反向連結頁面，然�
 
 **Broken target URL:** https://www.adobe.com/support/flash/how/subjects/jpdemo/
 
-**Suggested redirect:** https://www.adobe.com/support/flash/
+**Suggested redirect:** https://www.adobe.com/tw/support/flash/
 
 ---
 
@@ -311,7 +311,7 @@ Sites Optimizer會建立一個票證。 其中會列出反向連結頁面，然�
 
 **Broken target URL:** https://www.adobe.com/shockwave/download/download.cgi?P1_Prod_Version=ShockwaveFlash&P5_Language=English
 
-**Suggested redirect:** https://www.adobe.com/shockwave/download/
+**Suggested redirect:** https://www.adobe.com/tw/shockwave/download/
 ```
 
 ![Jira票證是從兩個中斷的背景連結建立的，其中顯示反向連結頁面和每個背景連結的區段](./assets/jira-integration/broken-backlinks-jira-ticket.png){align="center"}
