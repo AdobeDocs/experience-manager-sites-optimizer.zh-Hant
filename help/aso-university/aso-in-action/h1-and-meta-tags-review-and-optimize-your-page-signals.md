@@ -124,7 +124,7 @@ H1向訪客介紹頁面，標題標籤在瀏覽器中識別該頁面並可影響
 
 ### 相關檔案
 
-- [開始使用Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-- [無效或缺少中繼資料機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+- [開始使用Adobe Sites Optimizer](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/basics)
+- [無效或缺少中繼資料機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 - [Google如何產生標題連結](https://developers.google.com/search/docs/appearance/title-link)
 - [Google如何產生搜尋代碼片段](https://developers.google.com/search/docs/appearance/snippet)
