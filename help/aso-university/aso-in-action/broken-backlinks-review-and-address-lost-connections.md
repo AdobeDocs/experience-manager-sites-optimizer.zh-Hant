@@ -1,17 +1,17 @@
 ---
-title: 尋找並修正中斷的內部連結
-description: 瞭解中斷的內部連結如何影響導覽，以及如何在ASO中檢閱和解決這些連結。
+title: 中斷的反向連結：檢閱並解決失去的連線
+description: 說明中斷的背景連結、其重要原因，以及如何檢閱Adobe Sites Optimizer建議的動作。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '126'
 ht-degree: 2%
 ---
-# 尋找並修正中斷的內部連結
+# 中斷的反向連結：檢閱並解決失去的連線
 
 [!BADGE 即將推出]{type=Informative tooltip="本課程即將推出。 請回訪以取得更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 學習內容
 
-* 瞭解中斷的內部連結如何影響導覽，以及如何在ASO中檢閱和解決這些連結。
+* 說明中斷的背景連結、其重要原因，以及如何檢閱Adobe Sites Optimizer建議的動作。
 
-![即將推出影片：尋找並修正中斷的內部連結](../assets/coming-soon.png)
+![即將播放影片：中斷的回溯連結：檢閱並解決失去的連線](../assets/coming-soon.png)
 
 如需詳細指示和需求，請參閱[Sites Optimizer檔案](../../documentation/overview.md)。

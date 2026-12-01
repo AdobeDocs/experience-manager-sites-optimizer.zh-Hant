@@ -1,17 +1,17 @@
 ---
-title: ASO快速入門：您的第一個產品導覽
-description: 導覽產品介面，並檢視在何處尋找和檢閱最佳化機會。
+title: 影像替代文字：檢閱並改善您的說明
+description: 說明替代文字的用途，並示範如何檢閱建議，以取得更實用的影像說明。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '123'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# ASO快速入門：您的第一個產品導覽
+# 影像替代文字：檢閱並改善您的說明
 
 [!BADGE 即將推出]{type=Informative tooltip="本課程即將推出。 請回訪以取得更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 學習內容
 
-* 導覽產品介面，並檢視在何處尋找和檢閱最佳化機會。
+* 說明替代文字的用途，並示範如何檢閱建議，以取得更實用的影像說明。
 
-![影片即將推出： ASO快速入門：您的第一個產品導覽](../assets/coming-soon.png)
+![即將推出影片：影像替代文字：檢閱並改善您的說明](../assets/coming-soon.png)
 
 如需詳細指示和需求，請參閱[Sites Optimizer檔案](../../documentation/overview.md)。

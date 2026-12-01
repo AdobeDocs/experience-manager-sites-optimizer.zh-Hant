@@ -1,17 +1,17 @@
 ---
-title: 瞭解並解決中斷的背景連結
-description: 瞭解中斷的背景連結是什麼、其重要原因，以及如何檢閱ASO建議的動作。
+title: Source的Autofix：檢閱並套用最佳化
+description: 說明來源修正的意義，並示範支援商機的檢閱與申請程式。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '120'
+source-wordcount: '131'
 ht-degree: 2%
 ---
-# 瞭解並解決中斷的背景連結
+# Source的Autofix：檢閱並套用最佳化
 
 [!BADGE 即將推出]{type=Informative tooltip="本課程即將推出。 請回訪以取得更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 學習內容
 
-* 瞭解中斷的背景連結是什麼、其重要原因，以及如何檢閱ASO建議的動作。
+* 說明來源修正的意義，並示範支援商機的檢閱與申請程式。
 
-![即將推出的影片：瞭解並解決中斷的背景連結](../assets/coming-soon.png)
+![即將推出影片： Source的Autofix：檢閱並套用您的最佳化](../assets/coming-soon.png)
 
 如需詳細指示和需求，請參閱[Sites Optimizer檔案](../../documentation/overview.md)。

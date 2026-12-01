@@ -1,17 +1,17 @@
 ---
-title: Source的Autofix：ASO如何修正網站Source內容中的問題
-description: 瞭解在來源進行修正的意義，並瞭解如何檢閱和套用支援機會的修正。
+title: 內容新鮮度：檢閱和重新整理您的內容
+description: 說明讓內容過期的原因，以及Adobe Sites Optimizer如何協助客戶識別可能需要注意的頁面。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '147'
+source-wordcount: '132'
 ht-degree: 2%
 ---
-# Source的Autofix：ASO如何修正網站Source內容中的問題
+# 內容新鮮度：檢閱和重新整理您的內容
 
 [!BADGE 即將推出]{type=Informative tooltip="本課程即將推出。 請回訪以取得更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 學習內容
 
-* 瞭解在來源進行修正的意義，並瞭解如何檢閱和套用支援機會的修正。
+* 說明讓內容過期的原因，以及Adobe Sites Optimizer如何協助客戶識別可能需要注意的頁面。
 
-![即將推出的影片： Source的Autofix：ASO如何修正您網站的Source內容中的問題](../assets/coming-soon.png)
+![即將推出影片：內容新鮮度：檢閱並重新整理您的內容](../assets/coming-soon.png)
 
 如需詳細指示和需求，請參閱[Sites Optimizer檔案](../../documentation/overview.md)。

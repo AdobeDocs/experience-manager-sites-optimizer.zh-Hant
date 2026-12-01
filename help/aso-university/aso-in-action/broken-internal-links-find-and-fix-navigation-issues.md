@@ -1,17 +1,17 @@
 ---
-title: 最佳化H1標題和Meta標籤
-description: 瞭解H1標題和中繼標籤的角色，然後檢閱ASO的建議。
+title: 內部連結損毀：尋找並修正導覽問題
+description: 說明中斷的內部連結如何影響導覽，並示範如何在Adobe Sites Optimizer中檢閱和解決這些問題。
 role: Admin, Leader, User
 level: Beginner, Intermediate
 doc-type: Feature Video
 last-substantial-update: 2026-11-16
 hide: true
-source-git-commit: d09dcf576bd85cafc4352fb5b653363e0de52279
+source-git-commit: 4a075e4fe7ac11ad2830db9f90efc8754c20e415
 workflow-type: tm+mt
-source-wordcount: '117'
+source-wordcount: '135'
 ht-degree: 2%
 ---
-# 最佳化H1標題和Meta標籤
+# 內部連結損毀：尋找並修正導覽問題
 
 [!BADGE 即將推出]{type=Informative tooltip="本課程即將推出。 請回訪以取得更新。"}
 
@@ -24,8 +24,8 @@ ht-degree: 2%
 
 ## 學習內容
 
-* 瞭解H1標題和中繼標籤的角色，然後檢閱ASO的建議。
+* 說明中斷的內部連結如何影響導覽，並示範如何在Adobe Sites Optimizer中檢閱和解決這些問題。
 
-![影片即將推出：最佳化H1標題和Meta標籤](../assets/coming-soon.png)
+![即將播放影片：內部連結損毀：尋找並修正導覽問題](../assets/coming-soon.png)
 
 如需詳細指示和需求，請參閱[Sites Optimizer檔案](../../documentation/overview.md)。
