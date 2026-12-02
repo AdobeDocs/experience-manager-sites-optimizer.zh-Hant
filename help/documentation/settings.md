@@ -8,10 +8,10 @@ product_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: c372679073253df686a77daccb6cb548622181f5
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '749'
-ht-degree: 100%
+source-wordcount: '796'
+ht-degree: 94%
 ---
 # Sites Optimizer 設定
 
@@ -153,4 +153,8 @@ POST https://graph.microsoft.com/v1.0/sites/{siteId}/permissions
 4. 取消勾選「**通知共用對象**」，接著按下「**共用**」。
 
 共用完成後，在對話框中按下「**驗證連線**」，接著按下「**儲存**」。
+
+## 預檢設定
+
+**預檢設定**&#x200B;卡片會開啟預檢稽核的設定，例如要忽略的連結。 Select **管理設定**&#x200B;以開啟。 您可以變更一個網站的設定，或變更整個組織的設定（如果您有許可權）。 如需詳細資訊，請參閱[預檢稽核設定](./preflight/audit-settings.md)。
 

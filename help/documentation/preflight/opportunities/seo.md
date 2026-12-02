@@ -5,9 +5,9 @@ badgePreflightSEO: label="預檢 — SEO" type="Caution" url="./seo.md" tooltip=
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
 workflow-type: tm+mt
-source-wordcount: '206'
+source-wordcount: '228'
 ht-degree: 0%
 ---
 # 預檢 — SEO稽核
@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Preflight中的&#x200B;**SEO**&#x200B;類別會將稽核分組，以評估針對搜尋引擎最佳化頁面的效果。 當您執行「印前檢查」稽核時，這些稽核會評估頁面的中繼資料、標題結構、連結和內容，以及您可以在發佈之前檢閱和解決的表面商機。
 
-在結果儀表板中，展開&#x200B;**SEO**&#x200B;類別以檢視每個稽核、是否通過以及找到的機會數。 選取稽核以開啟其詳細資訊頁面並處理商機。 若要瞭解如何解譯結果並解決機會，請參閱[預檢中的稽核結果](../audit-results.md)。
+在結果儀表板中，展開&#x200B;**SEO**&#x200B;類別以檢視每個稽核、是否通過以及找到的機會數。 Select稽核可開啟其詳細資訊頁面並處理商機。 若要瞭解如何解譯結果並解決機會，請參閱[預檢中的稽核結果](../audit-results.md)。
 
 SEO類別包含下列稽核：
 
@@ -27,3 +27,5 @@ SEO類別包含下列稽核：
 * [規範](./seo/canonical.md) — 檢閱頁面的規範連結。
 * [內文大小](./seo/body-size.md) — 檢閱頁面上的內文內容量。
 * [Lorem ipsum](./seo/lorem-ipsum.md) — 偵測內容中剩餘的預留位置文字。
+
+有些稽核的設定可供您變更網站，例如忽略連結。 請參閱[預檢稽核設定](../audit-settings.md)。
