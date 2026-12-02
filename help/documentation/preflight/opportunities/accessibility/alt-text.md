@@ -84,6 +84,6 @@ Recommendations旨在簡潔、相關，並符合協助工具的最佳實務。 �
    * 針對連結唯一內容的影像，請說明連結的去向。
 1. 執行&#x200B;**重新分析**，在變更後再次檢查頁面。
 
-在AEM Sites頁面編輯器和Adobe Managed Services中，醒目提示需要&#x200B;**編輯模式**。 在Universal Editor中，影像必須是可編輯內容的一部分；如果影像本身無法直接編輯，預檢會反白顯示最近的可編輯區塊。 如需詳細資訊，請參閱頁面](../../audit-results.md#highlight-on-page)上的[醒目提示。
+在AEM Sites頁面編輯器和Adobe Managed Services中，醒目提示需要&#x200B;**編輯模式**。 在Universal Editor中，影像必須是可編輯內容的一部分；如果影像本身無法直接編輯，預檢會反白顯示最近的可編輯區塊。 如需詳細資訊，請參閱頁面[&#128279;](../../audit-results.md#highlight-on-page)上的醒目提示。
 
 若要瞭解如何檢閱和解決商機，請參閱[預檢中的稽核結果](../../audit-results.md)。 如需Sites Optimizer及其最佳化工作流程中的全網站機會，請參閱[遺失替代文字機會](/help/documentation/opportunities/missing-alt-text.md)。
