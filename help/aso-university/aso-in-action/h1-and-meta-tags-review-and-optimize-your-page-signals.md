@@ -23,7 +23,7 @@ ht-degree: 0%
 
 Adobe Sites Optimizer中的&#x200B;**H1與Meta標籤**&#x200B;機會建議改善頁面的主要標題、標題標籤和中繼說明。 它整合了關鍵字研究、頁面選擇以及建議用語的檢查，因此您可以檢閱建議，而不是從頭開始草稿每次變更。 您可以決定要編輯或核准的變更。 更新內容來源和發佈即時頁面是獨立的步驟。
 
-如需相關的公用產品指南，請參閱[無效或遺失的中繼資料機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
+如需相關的公用產品指南，請參閱[無效或遺失的中繼資料機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)。
 
 本文會依照隨附的Adobe Sites Optimizer University影片中示範的工作流程進行。
 
@@ -137,12 +137,12 @@ Adobe Sites Optimizer將中繼資料問題偵測、建議的用語和人工審�
 
 ### 無效或缺少中繼資料機會
 
-Adobe的[無效或遺失的中繼資料商機](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)檔案說明如何識別中繼資料問題、產生建議值、檢視AI基本原理以及編輯建議。 H1和Meta標籤影片會在其錄製的介面中示範稽核程式。 在套用變更之前，請檢視您自己的網站目前的連線需求、許可權和部署指示。
+Adobe的[無效或遺失的中繼資料商機](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)檔案說明如何識別中繼資料問題、產生建議值、檢視AI基本原理以及編輯建議。 H1和Meta標籤影片會在其錄製的介面中示範稽核程式。 在套用變更之前，請檢視您自己的網站目前的連線需求、許可權和部署指示。
 
 ## 相關檔案
 
-* [開始使用Adobe Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [無效或缺少中繼資料機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
+* [開始使用Adobe Sites Optimizer](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [無效或缺少中繼資料機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/invalid-or-missing-metadata)
 * [Google如何產生標題連結](https://developers.google.com/search/docs/appearance/title-link)
 * [Google如何產生搜尋代碼片段](https://developers.google.com/search/docs/appearance/snippet)
 
