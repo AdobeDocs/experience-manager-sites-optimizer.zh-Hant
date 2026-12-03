@@ -8,7 +8,7 @@ duration: 421
 last-substantial-update: 2026-12-01
 jira: KT-23323
 hide: true
-source-git-commit: fe9e480690b875a6deda9604f1d90850fd3c37a1
+source-git-commit: e89479c4c41b14c5a76a3de855a1a2d788064805
 workflow-type: tm+mt
 source-wordcount: '1764'
 ht-degree: 0%
@@ -77,7 +77,7 @@ H1向訪客介紹頁面，標題標籤在瀏覽器中識別該頁面並可影響
 
 對於每個相關群組，系統會選取最適合的合格頁面。 這有助於避免多個頁面為了相同的搜尋意圖而競爭。 如果沒有足夠的資訊來進行適當的比對，建議可能會延後。
 
-![課程比對程式的概念圖。 Semrush搜尋和關鍵字資料會通知具有類似意圖的查詢群組。 相關群組符合一個最適合的合格頁面。 系統會分別評估建議的H1、標題標籤和中繼說明，因此並非每個標籤都需要變更。 如果沒有足夠的資訊可供適當的相符專案，建議可能會延遲。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png)
+![課程比對程式的概念圖。 Semrush搜尋和關鍵字資料會通知具有類似意圖的查詢群組。 相關群組符合一個最適合的合格頁面。 系統會分別評估建議的H1、標題標籤和中繼說明，因此並非每個標籤都需要變更。 如果沒有足夠的資訊可供適當的相符專案，建議可能會延遲。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/fig-1-keywords-to-tags.png){width="66%" align="center"}
 
 *課程會將搜尋意圖連線到適當的頁面，然後分別評估每個標籤的建議。*
 
@@ -95,13 +95,13 @@ H1向訪客介紹頁面，標題標籤在瀏覽器中識別該頁面並可影響
 
 1. **比較現有與建議。** 檢查建議文字是否反映頁面的主旨、產品和宣告。 關鍵字比對只有在符合內容時才有幫助。
 
-   ![「修正中繼標籤」表格會比較H1、Meta標題和Meta說明的現有值和建議值。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png)
+   ![「修正中繼標籤」表格會比較H1、Meta標題和Meta說明的現有值和建議值。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-01-recommendations.png){align="center"}
 
    *將現有的文字與每個建議進行比較。 Frescopa Coffee準備範例資料，於05:43擷取於視訊。*
 
 1. **開啟檢視AI基本原則。** 請連同頁面本身閱讀說明。 基本原理支援此決定；它不能代替檢查事實。
 
-   ![AI基本原理彈出視窗說明提議的標題如何讓頁面的袋裝咖啡和咖啡盒更加明確，同時保留Frescopa名稱。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png)
+   ![AI基本原理彈出視窗說明提議的標題如何讓頁面的袋裝咖啡和咖啡盒更加明確，同時保留Frescopa名稱。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-02-ai-rationale.png){align="center"}
 
    *在接受文字之前，請先閱讀網頁的AI基本原理說明。 準備範例資料，擷取於06:01。*
 
@@ -109,7 +109,7 @@ H1向訪客介紹頁面，標題標籤在瀏覽器中識別該頁面並可影響
 
 1. **選擇適當的完成動作。** 僅使用&#x200B;**標籤為已部署**&#x200B;來記錄已在其他地方完成的變更。 若要透過支援的連線套用核准的列，示範的工作流程會使用&#x200B;**部署至作者**。
 
-   ![已選取三個建議列，並且已啟用[部署到作者]按鈕。 橫幅狀態本機模擬：沒有網站變更。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png)
+   ![已選取三個建議列，並且已啟用[部署到作者]按鈕。 橫幅狀態本機模擬：沒有網站變更。](assets/h1-and-meta-tags-review-and-optimize-your-page-signals/h1-meta-03-deploy-to-author.png){align="center"}
 
    *Select在使用「部署至作者」之前已檢閱資料列。 使用已準備的範例資料進行本機模擬，於06:21:擷取網站未發生變更。 更新來源不會發佈頁面。*
 
