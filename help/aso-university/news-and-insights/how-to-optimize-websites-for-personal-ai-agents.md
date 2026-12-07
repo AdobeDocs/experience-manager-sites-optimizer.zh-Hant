@@ -155,7 +155,7 @@ Signature-Agent: "https://chatgpt.com"
 
 *個人代理程式最佳化(Beta)中的[整備]索引標籤。 frescopa.coffee是Adobe的示範網站，數字為範例資料。 [檢視完整大小的熒幕擷圖](assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)。*
 
-若要檢視您自己的網站對個人代理程式的準備程度，請在sitesoptimizer.live](https://sitesoptimizer.live/)上執行[免費檢查。 輸入您的網域；不需要登入。
+若要檢視您自己的網站對個人代理程式的準備程度，請在sitesoptimizer.live[&#128279;](https://sitesoptimizer.live/)上執行免費檢查。 輸入您的網域；不需要登入。
 
 ## 常見問題 {#faq}
 
