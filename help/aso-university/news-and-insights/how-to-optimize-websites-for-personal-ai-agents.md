@@ -145,7 +145,7 @@ Signature-Agent: "https://chatgpt.com"
 
 ### 協助工具問題機會
 
-[協助工具問題機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)會找出您網站上的協助工具問題，並將每個問題對應至網頁內容協助工具准則(WCAG)。 對於每個問題，它都會在&#x200B;**如何修正問題**&#x200B;下顯示准則、對使用者的影響、失敗的元素以及它們在頁面上的顯示位置，以及AI產生的建議。 自動部署修正需要Sites Optimizer Ultimate。 否則，**要求核准**&#x200B;會傳送電子郵件給您的AEM網站管理員，其中包含修正的詳細資料。
+[協助工具問題機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)會找出您網站上的協助工具問題，並將每個問題對應至網頁內容協助工具准則(WCAG)。 對於每個問題，它都會在&#x200B;**如何修正問題**&#x200B;下顯示准則、對使用者的影響、失敗的元素以及它們在頁面上的顯示位置，以及AI產生的建議。 自動部署修正需要Sites Optimizer Ultimate。 否則，**要求核准**&#x200B;會傳送電子郵件給您的AEM網站管理員，其中包含修正的詳細資料。
 
 ### Personal Agent Optimization (beta)
 
@@ -169,8 +169,8 @@ Signature-Agent: "https://chatgpt.com"
 
 ## 相關檔案 {#related-documentation}
 
-* [開始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [協助工具問題機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [開始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [協助工具問題機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [網頁內容可及性指引 (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI開發人員檔案：代理程式存取](https://developers.openai.com/commerce/agent-access)
 * [Cloudflare變更記錄檔：管理AI流量的新選項](https://developers.cloudflare.com/changelog/post/2026-07-01-ai-traffic-options/)

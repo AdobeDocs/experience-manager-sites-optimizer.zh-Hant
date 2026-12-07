@@ -218,7 +218,7 @@ forms：工具可讓個人代理程式省下許多步驟，並避免代價高昂
 * [WebMCP直譯器、W3C Web Machine Learning社群群組](https://github.com/webmachinelearning/webmcp)
 * [WebMCP、適用於開發人員的Chrome](https://developer.chrome.com/docs/ai/webmcp)
 * [網站工具， ChatGPT學習](https://learn.chatgpt.com/docs/webmcp)
-* [無障礙問題商機，AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [無障礙問題商機，AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 
 ## 關於作者
 

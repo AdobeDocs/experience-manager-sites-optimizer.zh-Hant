@@ -143,7 +143,7 @@ AEM Sites Optimizer可偵測您網站上的協助工具問題，並根據網頁�
 
 ### 協助工具問題機會
 
-[協助工具問題機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)列出每個問題及其WCAG指引、其對使用者的影響、失敗元素及其出現在頁面上的位置。 AI產生的建議會顯示在&#x200B;**如何修正問題**&#x200B;下。 自動部署修正需要Sites Optimizer Ultimate；否則，**要求核准**&#x200B;會通知您的AEM網站管理員。 在套用變更之前，請檢視您網站的最新需求檔案。
+[協助工具問題機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)列出每個問題及其WCAG指引、其對使用者的影響、失敗元素及其出現在頁面上的位置。 AI產生的建議會顯示在&#x200B;**如何修正問題**&#x200B;下。 自動部署修正需要Sites Optimizer Ultimate；否則，**要求核准**&#x200B;會通知您的AEM網站管理員。 在套用變更之前，請檢視您網站的最新需求檔案。
 
 ## 常見問題 {#faq}
 
@@ -157,8 +157,8 @@ AEM Sites Optimizer可偵測您網站上的協助工具問題，並根據網頁�
 
 ## 相關檔案 {#related-documentation}
 
-* [開始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/basics)
-* [協助工具問題機會](https://experienceleague.adobe.com/en/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
+* [開始使用 AEM Sites Optimizer](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/basics)
+* [協助工具問題機會](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-sites-optimizer/content/documentation/opportunities/accessibility-issues)
 * [網頁內容可及性指引 (WCAG) 2.1](https://www.w3.org/TR/WCAG21/)
 * [OpenAI開發人員檔案：代理程式存取](https://developers.openai.com/commerce/agent-access)
 * [什麼是Poppy：個人代理程式通訊協定？](what-is-poppy-the-personal-agent-protocol.md)
