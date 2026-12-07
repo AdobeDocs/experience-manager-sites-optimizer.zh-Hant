@@ -17,7 +17,7 @@ ht-degree: 1%
 
 作者：**Quentin Yacoub**，SEO/GEO專家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509201/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509222/?captions=chi_hant&learn=on&enablevpops)
 
 個人AI代理程式是一種AI助理，會從個人取得目標並在網路上為其完成目標。 它會使用自己的瀏覽器來搜尋、按一下並填寫表單，並在使用者關閉應用程式後繼續運作。 不像聊天機器人，它會讀取您的頁面來回答問題，代理程式會操作您的網站，因此它需要一個可以使用的介面。 讓您的頁面易於存取是最實用的準備方式，這些相同的修正也能協助人員。
 

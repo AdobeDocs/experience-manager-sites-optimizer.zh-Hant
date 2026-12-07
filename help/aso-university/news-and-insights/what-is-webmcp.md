@@ -16,7 +16,7 @@ ht-degree: 0%
 
 作者：**Quentin Yacoub**，SEO/GEO專家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509194/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509213/?captions=chi_hant&learn=on&enablevpops)
 
 WebMCP是建議的網頁標準，可讓個人代理程式直接呼叫網頁發佈工具，而不需呼叫
 以個人的方式點進頁面。 它正在W3C網路機器學習社群中孵化

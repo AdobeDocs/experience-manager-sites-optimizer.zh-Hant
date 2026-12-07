@@ -16,7 +16,7 @@ ht-degree: 0%
 
 作者：**Quentin Yacoub**，SEO/GEO專家
 
->[!VIDEO](https://video.tv.adobe.com/v/3509193/?learn=on&enablevpops){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3509204/?captions=chi_hant&learn=on&enablevpops){transcript=true}
 
 Poppy是Meta和Sierra的開放標準，用於說明個人代理的運作方式。
 代表某人處理業務。 企業在`/.well-known/poppy.json`將一個poppy.json檔案發佈至
