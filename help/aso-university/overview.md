@@ -1,10 +1,10 @@
 ---
 title: Sites Optimizer大學
 description: 透過Sites Optimizer University瞭解網站最佳化和SEO Essentials，以及如何針對Adobe Experience Manager Sites Optimizer機會採取行動。
-source-git-commit: 8423651f28742ea9a9e0d70901e7c47d50a1acc2
+source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
 workflow-type: tm+mt
-source-wordcount: '379'
-ht-degree: 3%
+source-wordcount: '513'
+ht-degree: 2%
 ---
 
 # Sites Optimizer大學
@@ -21,13 +21,40 @@ ht-degree: 3%
 
 ::::landing-cards-container
 :::card
-![什麼是個人AI代理程式？](/help/aso-university/assets/coming-soon.png)
+![什麼是個人AI代理程式？](https://images-tv.adobe.com/mpcv3/14180/3509201/d8195c30-94b5-4070-859b-b9dda5515d1d/7c75648993f4437aa7ff255b205827c3_1796409580-1920x1080.jpg)
 
-什麼是個人AI代理程式？
+什麼是個人AI代理？
 
-說明什麼是個人AI代理、它們與聊天機器人的不同之處，以及它們如何協助人們完成任務。
+瞭解個人AI代理程式如何與網站互動，以及如何為其造訪做好準備。
 
-[即將推出](news-and-insights/what-is-a-personal-ai-agent.md)
+[觀看內容](news-and-insights/what-is-a-personal-ai-agent.md)
+:::
+:::card
+![個人代理程式最佳化整備儀表板](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
+
+如何為個人AI代理程式最佳化網站？
+
+瞭解如何協助代理程式存取、讀取和使用您的網站，以及測試他們是否能完成工作。
+
+[讀取](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+:::
+:::card
+![什麼是Poppy：個人代理程式通訊協定？](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
+
+什麼是Poppy：個人代理程式通訊協定？
+
+瞭解企業如何使用個人AI代理程式，以及客戶如何控制存取權。
+
+[觀看內容](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+:::
+:::card
+![什麼是WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
+
+什麼是WebMCP
+
+瞭解網站如何公開供代理程式在瀏覽器中使用的工具。
+
+[觀看內容](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
@@ -73,7 +100,7 @@ Source的Autofix：檢閱並套用最佳化
 [即將推出](aso-in-action/image-alt-text-review-and-improve-your-descriptions.md)
 :::
 :::card
-![H1與Meta標籤：檢閱並最佳化您的頁面訊號](/help/aso-university/assets/h1-and-meta-tags-review-and-optimize-your-page-signals.jpg)
+![H1與Meta標籤：檢閱並最佳化您的頁面訊號](https://images-tv.adobe.com/mpcv3/14144/3508901/d8195c30-94b5-4070-859b-b9dda5515d1d/b3c66ed2ddb64ab9ba3787374b35dbcd_1796151479-1920x1080.jpg)
 
 H1和Meta標籤：檢閱和最佳化頁面訊號
 
