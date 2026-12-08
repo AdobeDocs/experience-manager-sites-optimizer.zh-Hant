@@ -10,9 +10,9 @@ topic_v2:
     internal-label: Metadata
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
-source-git-commit: 59c097682899889aa2a5d76333f80cc58e28ff1e
+source-git-commit: d6cc75602d87ab6dd48ec623ba85b8f0cfe7da2a
 workflow-type: tm+mt
-source-wordcount: '389'
+source-wordcount: '391'
 ht-degree: 48%
 ---
 # AEM Sites Optimizer 預檢
@@ -25,7 +25,7 @@ ht-degree: 48%
 
 AEM Sites Optimizer中的「預檢」可協助您分析內容和結構，並透過可行的建議來呈現商機，以在頁面正式上線之前驗證和最佳化頁面。 此功能專為作者、行銷人員和開發人員設計，協助確保頁面具備高品質、良好效能且可隨時發佈，同時減少重複工作。
 
-您從編寫環境開始Preflight，並選取&#x200B;**分析頁面**&#x200B;以執行其稽核。 稽核會評估頁面的一個方面，例如其中繼資料或標題結構，以及預檢群組相關稽核分為多個類別，例如&#x200B;**SEO**&#x200B;和&#x200B;**協助工具**。 接著，預檢會報告針對頁面通過的稽核百分比，以及它找到的機會，也就是您可以改善的特定專案，每個專案都會提供可操作的建議。
+您從編寫環境開始Preflight，並選取&#x200B;**分析頁面**&#x200B;以執行其稽核。 稽核會評估頁面的一個方面，例如其中繼資料、標題結構或色彩對比，以及預檢群組相關稽核分為多個類別，例如&#x200B;**SEO**&#x200B;和&#x200B;**協助工具**。 接著，預檢會報告針對頁面通過的稽核百分比，以及它找到的機會，也就是您可以改善的特定專案，每個專案都會提供可操作的建議。
 
 ## 開始使用預檢
 
