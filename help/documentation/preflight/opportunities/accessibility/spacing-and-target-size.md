@@ -65,6 +65,6 @@ ht-degree: 0%
 * **AEM Sites頁面編輯器和Adobe Managed Services (AMS)：**&#x200B;當Preflight在頁面上找到元素時，它會捲動到元素並概述它。 醒目提示需要&#x200B;**編輯模式**。
 * 此稽核尚不支援&#x200B;**通用編輯器：**&#x200B;醒目提示。 使用&#x200B;**Element**&#x200B;區段中的文字或CSS選取器來尋找元素。
 
-如需詳細資訊，請參閱頁面](../../audit-results.md#highlight-on-page)上的[醒目提示。
+如需詳細資訊，請參閱頁面[&#128279;](../../audit-results.md#highlight-on-page)上的醒目提示。
 
 若要瞭解如何檢閱和解決商機，請參閱[預檢中的稽核結果](../../audit-results.md)。
