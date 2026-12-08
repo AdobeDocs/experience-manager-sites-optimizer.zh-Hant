@@ -5,9 +5,9 @@ badgePreflightSEO: label="預檢 — SEO" type="Caution" url="./seo.md" tooltip=
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: baa8fd421a1e8c13fe6a3ee1f3c825cc330d8aae
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '228'
+source-wordcount: '244'
 ht-degree: 0%
 ---
 # 預檢 — SEO稽核
@@ -27,5 +27,6 @@ SEO類別包含下列稽核：
 * [規範](./seo/canonical.md) — 檢閱頁面的規範連結。
 * [內文大小](./seo/body-size.md) — 檢閱頁面上的內文內容量。
 * [Lorem ipsum](./seo/lorem-ipsum.md) — 偵測內容中剩餘的預留位置文字。
+* [字詞搜尋](./seo/term-search.md)：尋找為您的組織或網站設定的字詞和片語，並附上選用的建議替代專案。
 
 有些稽核的設定可供您變更網站，例如忽略連結。 請參閱[預檢稽核設定](../audit-settings.md)。
