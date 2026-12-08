@@ -5,14 +5,18 @@ badgePreflightSEO: label="預檢 — SEO" type="Caution" url="../seo.md" tooltip
 product_v2:
   - id: fd1f54a9-f50c-467d-8956-cebbaf4f3eb8
     internal-label: Experience Manager
-source-git-commit: 659419fa2eb570b4e1fedf87c35c5c60c46ffc8a
+source-git-commit: 4167e388698daeb09a6303b94f8fef3466c342c0
 workflow-type: tm+mt
-source-wordcount: '375'
+source-wordcount: '448'
 ht-degree: 1%
 ---
 # Preflight - Lorem ipsum稽核
 
 **Lorem ipsum**&#x200B;稽核會偵測頁面內容中留下的預留位置文字。
+
+>[!NOTE]
+>
+>不建議使用Lorem ipsum稽核。 請改用[字詞搜尋稽核](./term-search.md)。 您的網站必須先啟用字詞搜尋，才能使用。 將`lorem ipsum`設定為搜尋字詞，以繼續檢查此預留位置片語。 當兩個稽核都啟用時，每個相符的位置都會在&#x200B;**Lorem ipsum**&#x200B;和&#x200B;**字詞搜尋**&#x200B;下報告，直到移除Lorem ipsum稽核為止。
 
 ## 為何重要
 
@@ -37,7 +41,7 @@ ht-degree: 1%
 
 ## 已知限制
 
-* **只偵測到「lorem ipsum」：**&#x200B;其他預留位置文字，例如「TBD」或其他不含「lorem ipsum」的拉丁填字詞。
+* **只偵測到「lorem ipsum」：**&#x200B;其他預留位置文字，例如「TBD」或其他不含「lorem ipsum」的拉丁填字詞。 若要檢查已設定的字詞和片語，請使用[字詞搜尋稽核](./term-search.md)。
 * **頁面：**&#x200B;上的醒目提示不適用於頁面標題或中繼資料，因為它們未出現在頁面上。 使用&#x200B;**詳細資料**&#x200B;和&#x200B;**元素**&#x200B;方塊來尋找文字。
 
 ## 如何解決
