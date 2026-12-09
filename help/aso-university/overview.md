@@ -1,10 +1,10 @@
 ---
 title: Sites Optimizer大學
 description: 透過Sites Optimizer University瞭解網站最佳化和SEO Essentials，以及如何針對Adobe Experience Manager Sites Optimizer機會採取行動。
-source-git-commit: 99ccecc04e1f8e3d78062363c17a97ee7835d12e
+source-git-commit: 9724d0afbf496fe1c98dd1f73e10f6be5e889adf
 workflow-type: tm+mt
-source-wordcount: '513'
-ht-degree: 2%
+source-wordcount: '517'
+ht-degree: 3%
 ---
 
 # Sites Optimizer大學
@@ -27,7 +27,7 @@ ht-degree: 2%
 
 瞭解個人AI代理程式如何與網站互動，以及如何為其造訪做好準備。
 
-[觀看內容](news-and-insights/what-is-a-personal-ai-agent.md)
+[即將推出](news-and-insights/what-is-a-personal-ai-agent.md)
 :::
 :::card
 ![個人代理程式最佳化整備儀表板](news-and-insights/assets/how-to-optimize-websites-for-personal-ai-agents/how-to-optimize-websites-for-personal-ai-agents-01-pao-readiness.png)
@@ -36,7 +36,7 @@ ht-degree: 2%
 
 瞭解如何協助代理程式存取、讀取和使用您的網站，以及測試他們是否能完成工作。
 
-[讀取](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
+[即將推出](news-and-insights/how-to-optimize-websites-for-personal-ai-agents.md)
 :::
 :::card
 ![什麼是Poppy：個人代理程式通訊協定？](https://images-tv.adobe.com/mpcv3/14178/3509193/d8195c30-94b5-4070-859b-b9dda5515d1d/0d6e1a65a80a4641bf87e9b6b46e72e8_1796408409-1920x1080.jpg)
@@ -45,7 +45,7 @@ ht-degree: 2%
 
 瞭解企業如何使用個人AI代理程式，以及客戶如何控制存取權。
 
-[觀看內容](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
+[即將推出](news-and-insights/what-is-poppy-the-personal-agent-protocol.md)
 :::
 :::card
 ![什麼是WebMCP](https://images-tv.adobe.com/mpcv3/14179/3509194/d8195c30-94b5-4070-859b-b9dda5515d1d/66bc7d2d6ac04901b51c0edf1769e5ef_1796409240-1920x1080.jpg)
@@ -54,7 +54,7 @@ ht-degree: 2%
 
 瞭解網站如何公開供代理程式在瀏覽器中使用的工具。
 
-[觀看內容](news-and-insights/what-is-webmcp.md)
+[即將推出](news-and-insights/what-is-webmcp.md)
 :::
 ::::
 
